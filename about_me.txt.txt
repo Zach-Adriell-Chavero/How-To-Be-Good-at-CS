@@ -1,0 +1,3 @@
+Marco Aisiah Serevilla Evano
+
+In coding, abstraction hides complex internal implementation details behind a simple interface or UI (i guess?) so you can focus on what something does rather than how the machine or device is doing behind the scenes
